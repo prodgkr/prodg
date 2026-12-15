@@ -103,26 +103,32 @@
   },
   {
     "url": "https://jp.pronews.com/news/202612101709808252.html",
-    "reason": "번역본 321자",
-    "date": "2026-12-10",
-    "hits": 1
+    "reason": "번역본 325자",
+    "date": "2026-12-15",
+    "hits": 2
   },
   {
     "url": "https://jp.pronews.com/news/202612101636808279.html",
-    "reason": "번역본 281자",
-    "date": "2026-12-10",
-    "hits": 1
+    "reason": "번역본 295자",
+    "date": "2026-12-15",
+    "hits": 2
   },
   {
     "url": "https://jp.pronews.com/news/202612101416808232.html",
     "reason": "번역본 466자",
-    "date": "2026-12-10",
-    "hits": 1
+    "date": "2026-12-15",
+    "hits": 2
   },
   {
     "url": "https://jp.pronews.com/news/202612131507807259.html",
     "reason": "번역본 495자",
     "date": "2026-12-14",
     "hits": 2
+  },
+  {
+    "url": "https://jp.pronews.com/news/202612151649809236.html",
+    "reason": "번역본 462자",
+    "date": "2026-12-15",
+    "hits": 1
   }
 ]
