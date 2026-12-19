@@ -7,9 +7,9 @@
   },
   {
     "url": "https://jp.pronews.com/news/202611131453798824.html",
-    "reason": "번역본 486자",
-    "date": "2026-11-22",
-    "hits": 1
+    "reason": "번역본 464자",
+    "date": "2026-12-19",
+    "hits": 2
   },
   {
     "url": "https://jp.pronews.com/news/202611131314799617.html",
@@ -147,6 +147,12 @@
     "url": "https://jp.pronews.com/news/202612171141809954.html",
     "reason": "번역본 313자",
     "date": "2026-12-17",
+    "hits": 1
+  },
+  {
+    "url": "https://jp.pronews.com/news/202612191144810325.html",
+    "reason": "번역본 328자",
+    "date": "2026-12-19",
     "hits": 1
   }
 ]
